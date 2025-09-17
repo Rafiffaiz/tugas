@@ -1,0 +1,70 @@
+web absen sekolah
+
+Murid
+1.regis 
+-Nama
+-Password
+-Jurusan
+-kelas
+
+2.login
+-Nama
+-Password
+
+3.absen
+(masuk)
+-Button foto
+-Button absen
+
+(izin)
+-button izin 
+-keterangan
+-button foto
+
+4.tab kelas utk melihat siswa & guru
+-button utk melihat siswa & guru
+-filter kelas (10,11,12,guru) 
+-memfilter jurusan masing2
+-muncul nama,foto dan real time
+
+
+
+
+
+ Guru
+1.Regis
+-Nama
+-password
+-guru mapel
+
+2.Login
+-Nama
+-password
+
+3.absen
+(masuk)
+-Button foto
+-Button absen
+
+(izin)
+-button izin 
+-keterangan
+-button foto
+
+4.tab kelas utk melihat data
+-button utk melihat siswa & guru
+-filter kelas (10,11,12,guru) 
+-memfilter jurusan masing2
+-muncul nama,foto dan real time
+
+
+Teachdev
+-Laravel
+-Js (buat realtime)
+
+
+*FITUR MURID*
+-1.Absen, izin, Edit Profile, liat data absen
+
+*FITUR GURU*
+1.Absen, izin, Edit Profile, liat data absen
